@@ -8,7 +8,9 @@ https://youtu.be/IFPMMRLkRjA
 🚀 Features
 🔐 User Registration & Login Authentication
 🔒 Secure password hashing using Werkzeug
-➕ Add new expenses with:
+
+➕ Add n<img width="983" height="459" alt="Secured_db" src="https://github.com/user-attachments/assets/ebda9356-99dd-412e-8966-51769bb1d8b7" />
+ew expenses with:
 Description
 Amount
 Category
